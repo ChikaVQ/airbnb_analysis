@@ -1,0 +1,14 @@
+minimum_nights
+number_of_reviews
+reviews_per_month
+calculated_host_listings_count
+availability_365
+ng_Bronx
+ng_Brooklyn
+ng_Manhattan
+ng_Queens
+ng_Staten Island
+room_Entire home/apt
+room_Private room
+room_Shared room
+has_reviews
