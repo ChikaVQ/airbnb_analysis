@@ -1,6 +1,6 @@
-# 🏠 Dự án Phân tích và Dự đoán Giá Airbnb NYC
+# Dự án Phân tích và Dự đoán Giá Airbnb NYC
 
-## 📋 Mục lục
+## Mục lục
 
 1. [Giới thiệu](#giới-thiệu)  
    - [Mô tả bài toán](#mô-tả-bài-toán)  
@@ -45,10 +45,10 @@ Dự án này tập trung vào việc **dự đoán giá thuê (price per night)
 
 **Ứng dụng thực tế:**
 
-- 🏡 **Cho host**: gợi ý mức giá phù hợp dựa trên dữ liệu lịch sử.  
-- 🧳 **Cho khách**: tham khảo xem giá của một listing có đắt/ rẻ hơn khu vực tương tự.  
-- 📈 **Cho nền tảng**: hỗ trợ đề xuất giá (pricing recommendation).  
-- 📊 **Phân tích thị trường**: hiểu xu hướng giá theo khu vực, loại phòng,…
+- **Cho host**: gợi ý mức giá phù hợp dựa trên dữ liệu lịch sử.  
+- **Cho khách**: tham khảo xem giá của một listing có đắt/ rẻ hơn khu vực tương tự.  
+- **Cho nền tảng**: hỗ trợ đề xuất giá (pricing recommendation).  
+- **Phân tích thị trường**: hiểu xu hướng giá theo khu vực, loại phòng,…
 
 ### Mục tiêu cụ thể
 
